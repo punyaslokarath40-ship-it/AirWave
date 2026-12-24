@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirWave</string>
+    <string name="tile_label">AirWave</string>
+    <string name="accessibility_service_label">AirWave Gesture Control</string>
+    <string name="accessibility_service_description">Lets AirWave perform hand-gesture actions you configure—such as scrolling, swiping, Back, Home, Recents, notifications, screenshots, and air-cursor taps. AirWave never reads screen content or sends camera data off your device.</string>
+    <string name="notification_channel_name">Hand Gesture Tracking</string>
+    <string name="notification_channel_desc">Shows status and quick pause/stop controls while AirWave tracks hand gestures.</string>
+</resources>

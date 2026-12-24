@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle concentric air-wave arcs -->
+    <path
+        android:pathData="M34,36 A26,26 0 0,1 74,36"
+        android:strokeWidth="3"
+        android:strokeColor="#38BDF8"
+        android:strokeAlpha="0.55"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+    <path
+        android:pathData="M26,28 A38,38 0 0,1 82,28"
+        android:strokeWidth="2.5"
+        android:strokeColor="#10E5A3"
+        android:strokeAlpha="0.35"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+    <!-- Stylized minimalist hand icon -->
+    <path
+        android:fillColor="#10E5A3"
+        android:pathData="M51,32 C51,30.3 52.3,29 54,29 C55.7,29 57,30.3 57,32 L57,52 L59.5,52 L59.5,35 C59.5,33.3 60.8,32 62.5,32 C64.2,32 65.5,33.3 65.5,35 L65.5,54 L68,54 L68,42 C68,40.3 69.3,39 71,39 C72.7,39 74,40.3 74,42 L74,63 C74,73.5 65.5,82 55,82 L50,82 C42.8,82 37.5,77.2 35,70.5 L31.2,60.3 C30.6,58.7 31.4,56.9 33,56.3 C34.6,55.7 36.4,56.5 37,58.1 L41,64 L42.5,64 L42.5,37 C42.5,35.3 43.8,34 45.5,34 C47.2,34 48.5,35.3 48.5,37 L48.5,52 L51,52 Z" />
+</vector>
